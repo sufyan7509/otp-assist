@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OTP Assist</string>
+    <string name="accessibility_service_description">Lets OTP Assist fill an OTP you typed into the currently focused text field, so you can enter one-time codes received on another phone.</string>
+</resources>
